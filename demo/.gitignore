@@ -1,0 +1,37 @@
+# Env
+.env
+.env.local
+.env.*.local
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# Node
+node_modules/
+.next/
+out/
+dist/
+build/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Audio uploads (展示会ではローカル保存しない方針)
+uploads/
+*.wav
+*.mp3
+*.m4a
+*.webm
+!tests/fixtures/*
+
+# Logs
+*.log

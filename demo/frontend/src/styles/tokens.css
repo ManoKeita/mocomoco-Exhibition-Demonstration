@@ -1,0 +1,14 @@
+/* Design tokens. globals.css から @import される。 */
+:root {
+  --mv-primary: #1F6FEB;
+  --mv-primary-weak: #E8F1FF;
+  --mv-accent: #00C2A8;
+  --mv-text: #0E1B2C;
+  --mv-text-sub: #5A6B82;
+  --mv-bg: #F7F9FC;
+  --mv-card: #FFFFFF;
+  --mv-border: #E3E8F0;
+  --mv-error: #E5484D;
+  --mv-warn: #F5A524;
+  --font-jp: "Noto Sans JP", system-ui, -apple-system, "Segoe UI", "Hiragino Sans", "Yu Gothic UI", sans-serif;
+}

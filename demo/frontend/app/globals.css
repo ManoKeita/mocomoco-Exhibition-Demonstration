@@ -1,0 +1,37 @@
+@import "../src/styles/tokens.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body {
+  background: var(--mv-bg);
+  color: var(--mv-text);
+  font-family: var(--font-jp);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* スケルトン用シマー */
+.skeleton {
+  background: linear-gradient(
+    90deg,
+    var(--mv-primary-weak) 0%,
+    #f0f5ff 50%,
+    var(--mv-primary-weak) 100%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.8s linear infinite;
+  border-radius: 6px;
+}
+
+/* スクロールバー控えめに */
+.scroll-thin::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+.scroll-thin::-webkit-scrollbar-thumb {
+  background: var(--mv-border);
+  border-radius: 3px;
+}
